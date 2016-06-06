@@ -6,9 +6,13 @@ Semantic Lego
 
 
 David Espinosa
+
 Columbia University
+
 Department of Computer Science
+
 New York, NY 10027
+
 espinosa at cs.columbia.edu
 
 Draft - March 20, 1995
@@ -36,6 +40,8 @@ Draft - March 20, 1995
 B.1　モナド変換子の定義
 
 [参考文献](参考文献)
+
+****
 
 ## 謝辞
 私の婚約者であるMary Ngは、数年間に渡ってこの論文のために忍耐強く待ってくれた。私は彼女なしでもそれを成すことができたでしょうが、それはずっと悪いものだったろうし、既に悪いものだった。Maryは大学院における苦もない最も嬉しい結果である。

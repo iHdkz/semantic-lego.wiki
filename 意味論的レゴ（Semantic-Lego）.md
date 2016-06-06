@@ -1,4 +1,4 @@
-意味論的レゴ©（Semantic Lego）
+# 意味論的レゴ©（Semantic Lego）
 
 デビッド エスピノーザ（David Espinosa）著
 

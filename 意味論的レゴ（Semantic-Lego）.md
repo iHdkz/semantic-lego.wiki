@@ -1,6 +1,7 @@
 # 意味論的レゴ©（Semantic Lego）
 
 デビッド エスピノーザ（David Espinosa）著<br />
+
 Semantic Lego<br />
 David Espinosa<br />
 Columbia University<br />

@@ -1,3 +1,3 @@
 Sorry Author, I'm so late for translating.
 
-[Semantic Lego](Semantic Lego)
+[意味論的レゴ（Semantic Lego）](Semantic Lego)

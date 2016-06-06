@@ -1,5 +1,5 @@
 # 意味論的レゴ©（Semantic Lego）
-<div style="text-align: center">
+
 デビッド エスピノーザ（David Espinosa）著<br />
 Semantic Lego<br />
 David Espinosa<br />
@@ -8,7 +8,6 @@ Department of Computer Science<br />
 New York, NY 10027<br />
 espinosa at cs.columbia.edu<br />
 Draft - March 20, 1995<br />
-</div>
 
 ***
 

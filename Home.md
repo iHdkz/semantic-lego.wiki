@@ -1,3 +1,3 @@
-Sorry Author, I'm so late for translating.
+Sorry Espinosa, I'm so late for translating.
 
 [意味論的レゴ（Semantic Lego）](意味論的レゴ（Semantic Lego）)

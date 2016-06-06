@@ -39,18 +39,6 @@ Draft - March 20, 1995
 
 [第３章 持ち上げ（lifting）](第３章 持ち上げ（lifting）)	47
 
-3.1　持ち上げ（lifting）	47
-
-3.1.1　形式的な持ち上げ	47
-
-3.1.2　モナドと持ち上げ	48
-
-3.2　語用論（pragmatics）	49
-
-3.2.1　ボトムアップ	49
-
-3.2.2　トップダウン	49
-
 [第4章 階層性（stratification）](第4章 階層性（stratification）)	50
 
 4.1　階層化モナド（stratified monads）	50

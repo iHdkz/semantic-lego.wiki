@@ -16,8 +16,6 @@
 
 デビッド エスピノーザ（David Espinosa）著
 
-岩城 秀和（訳）
-i.hidekazu@gmail.com
 
 
 

@@ -24,7 +24,7 @@ David Espinosa
 Columbia University
 Department of Computer Science
 New York, NY 10027
-espinosa@cs.columbia.edu
+espinosa at cs.columbia.edu
 
 Draft - March 20, 1995
 

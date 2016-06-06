@@ -1,5 +1,5 @@
 # 意味論的レゴ©（Semantic Lego）
-<div style="text-align: center;">
+<div style="text-align: center">
 デビッド エスピノーザ（David Espinosa）著<br />
 Semantic Lego<br />
 David Espinosa<br />

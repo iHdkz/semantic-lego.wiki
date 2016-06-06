@@ -75,73 +75,139 @@ Draft - March 20, 1995
 
  
 意味論的レゴ©（Semantic Lego）	1
+
 訳者まえがき	2
+
 概要	4
+
 謝辞	7
+
 第1章　はじめに	8
+
 1.1　ADT（抽象データ型）としての言語	9
+
 1.2　モノリシックインタプリタ（monolithic interpreter）	14
+
 1.3　モジュラーインタプリタ（modular interpreter）	17
+
 1.3.1　インタプリタの持ち上げ（lifting interpreter）	18
+
 1.3.2　階層化（stratified）インタプリタ	23
+
 1.4　例示	26
+
 1.4.1　Schemeのような言語	26
+
 1.4.2　非決定性と継続	28
+
 1.4.3　パラメータ化された統合システム（unified system of parametrization）	31
+
 1.4.4　再開機能（Resumption）	32
+
 第２章　モナド	34
+
 2.1　基本的な圏論	34
+
 2.1.1　圏（category）	34
+
 2.1.2　関手（functor）	34
+
 2.1.3　自然変換（natural transformation）	35
+
 2.1.4　始対象の性質（initiality）	35
+
 2.1.5　双対性（duality）	35
+
 2.1.6　圏論と関数型プログラミング	36
+
 2.1.7　参考文献	36
+
 2.2　モナド（monads）	36
+
 2.2.1　一つ目の定式化	36
+
 2.2.2　二つ目の定式化	37
+
 2.2.3　解釈	41
+
 2.3　モナド射（monad morphism）	41
+
 2.4　組み合わせないモナド	42
+
 2.5　組み合せたモナド	42
+
 2.6　モナド変換子（monad transformers）	43
+
 2.6.1　動機	43
+
 2.6.2　形式化	44
+
 2.6.3　モナド変換子のクラス	45
+
 2.6.4　モナド変換子の合成	46
 
 第３章　持ち上げ（lifting）	47
+
 3.1　持ち上げ（lifting）	47
+
 3.1.1　形式的な持ち上げ	47
+
 3.1.2　モナドと持ち上げ	48
+
 3.2　語用論（pragmatics）	49
+
 3.2.1　ボトムアップ	49
+
 3.2.2　トップダウン	49
+
 第4章　階層性（stratification）	50
+
 4.1　階層化モナド（stratified monads）	50
+
 4.2　階層化モナド変換子（stratified monad transformers）	51
+
 4.2.1　頂変換子（top transformers）	52
+
 4.2.2　底変換子（bottom transformers）	52
+
 4.2.3　周辺変換子（around transformers）	52
+
 4.2.4　継続変換子（continuation transformers）	52
+
 4.3　計算ADT	53
+
 4.4　言語ADT	53
+
 第5章　結論	55
+
 5.1　持ち上げ 対 階層性	55
+
 5.2　極限	55
+
 5.3　関連事項	55
+
 5.4　将来的事項	56
+
 5.5　結論	56
+
 付録A　雑記	57
+
 A.1　なぜSchemeか	57
+
 A.2　型についての重要な点	57
+
 A.3　型付きの値 対 型無しの値	57
+
 A.4　拡張可能な和と積	57
+
 付録B　コード	58
+
 B.1　モナド変換子の定義	58
-参考文献	65
+
+[参考文献](参考文献)
+
 著者参考文献一覧	65
+
 訳者が参考とした文献一覧	67
  
 謝辞

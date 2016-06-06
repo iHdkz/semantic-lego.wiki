@@ -1,1 +1,2 @@
-Welcome to the semantic-lego wiki!
+Sorry Author, I'm so late for translating.
+

@@ -1,5 +1,5 @@
 * [Home](Home)
-* [意味論的レゴ(Semantic Lego）](意味論的レゴ（Semantic Lego）)
+* [意味論的レゴ(Semantic Lego）](意味論的レゴ（Semantic-Lego）)
 * [第1章 はじめに](第1章-はじめに)
 * [第2章 モナド](第2章-モナド)
 * [第3章 持ち上げ（lifting）](第3章-持ち上げ（lifting）)

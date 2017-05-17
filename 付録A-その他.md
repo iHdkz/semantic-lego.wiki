@@ -34,10 +34,14 @@ Cardelliの探索言語（Quest language）でSLを書き換えることは良�
 
 %var : A Name → Env(A) → A
 
-を書くことができる。ここで、Env(A)は型Aの値を含む環境の型である。
+を書くことができる。ここで、Env(A)は型Aの値を含む環境の型である。もし我々が Name → AとしてEnv(A)を具体的に実装するならば、
+型 ∀A Name → (Name → A) → A を持つただ一つの関数が
 
 (lambda (name) (lambda (env) (env name)))
 
+であるということは、現実に証明可能である。
+
+この題材に対する良い参照は[Wadb]であり、これは多相的関数はただそれらの型だけから導かれる個性に従うというReynoldsの結果を記述している。
 (f (map g l)) = (map g (f l))
 
 ## A.3　型付きの値 対 型無しの値
